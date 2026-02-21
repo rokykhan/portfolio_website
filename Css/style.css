@@ -1,0 +1,129 @@
+:root {
+    --bg-main: #FFF7ED;
+    --bg-white: #FFFFFF;
+
+    --text-primary: #111827;
+    --text-secondary: #1F2937;
+    --text-muted: #6B7280;
+    --text-light: #9CA3AF;
+
+    --brand: #F97316;
+    --brand-hover: #EA580C;
+}
+
+
+.side-text {
+    position: absolute;
+    /* left: 80px; */
+    top: 524px;
+    transform: translateY(-50%) rotate(-90deg);
+    transform-origin: left top;
+    letter-spacing: 22px;
+    color: rgba(0, 0, 0, 0.12);
+}
+
+.side-text h1 {
+    font-size: 56px;
+    font-weight: 600;
+}
+
+.banner-text-content span {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--text-muted);
+}
+
+.banner-text-content h1 {
+    font-size: 60px;
+    font-weight: 700;
+    color: var(--text-primary);
+    line-height: 1.7;
+}
+
+.body-text {
+    font-size: 17px;
+    color: var(--text-muted);
+    text-align: justify;
+    font-weight: 400;
+    line-height: 1.7;
+}
+
+.banner-bg {
+    margin: 0;
+    height: 500px;
+    position: relative;
+    overflow: hidden;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* background right-corner semi circle */
+.banner-bg::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 66% 94%,
+            #f6b48a 0 230px,
+            #f9c9a5 230px 300px,
+            #fde6d3 300px 370px,
+            transparent 78px);
+    z-index: 0;
+
+}
+
+/* banner end  */
+/* about start  */
+.About{
+    padding: 150px 0;
+}
+.about-content {
+    background-color: #FFF7ED;
+    padding: 50px 100px;
+    text-align: center;
+}
+
+.section-title{
+    color: var(--text-primary);
+    font-size: 40px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.about-content p {}
+
+/* about end  */
+
+.info-item span{
+     color: var(--text-muted);
+}
+
+.info-item p{
+        font-size: 19px;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.experience{
+    padding: 0 0 150px 0;
+}
+.card{
+    padding: 15px 20px;
+}
+.card img{
+width: 50px;
+}
+.card h2{
+        font-size: 20px;
+    font-weight: 700;
+    line-height: 30px;
+    color: var(--text-primary);
+        margin: 20px 0 10px 0
+}
+.card p{
+        font-size: 17px;
+    font-weight: 400;
+    color: var(--text-muted);
+}
